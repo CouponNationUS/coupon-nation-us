@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<!--
+  BEFORE PUBLISHING:
+    1. Replace YOUR_DOMAIN with your domain, without https:// (2 times below)
+    2. Upload the official WhatsApp icon as whatsapp.png next to this file.
+       Until it exists, the button shows a chat bubble instead.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coupon Nation US</title>
+<meta name="description" content="Deals and coupon codes for US shoppers, on a free WhatsApp channel.">
+<meta name="theme-color" content="#0a2a5e">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOUR_DOMAIN/">
+<meta property="og:title" content="Coupon Nation US">
+<meta property="og:description" content="Deals and coupon codes for US shoppers, on a free WhatsApp channel.">
+<meta property="og:image" content="https://YOUR_DOMAIN/logo.png">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1925195158926633');
+fbq('track', 'PageView');
+</script>
+
+<style>
+:root{
+  --navy:#06122d; --gold:#fdb92e; 
+  --soft:#d5e6fa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;background:#0a2a5e}
+body{
+  min-height:100vh;min-height:100svh;color:#fff;
+  font:500 16px/1.5 "Plus Jakarta Sans",system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;
+  background:linear-gradient(120deg,#0a2a5e,#0b4a8f,#0f6fbd,#0b4a8f,#0a2a5e,#06122d,#0b3a78,#0a2a5e);
+  background-size:300% 300%;
+  animation:drift 10s ease-in-out infinite alternate;
+}
+@keyframes drift{from{background-position:0% 50%}to{background-position:100% 50%}}
+
+main{
+  max-width:460px;margin:0 auto;
+  padding:calc(22px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));
+}
+
+/* Header */
+.profile{display:flex;align-items:center;gap:13px}
+.avatar{
+  flex:none;width:60px;height:60px;border-radius:50%;background:#fff;
+  padding:2px;box-shadow:0 6px 18px rgba(3,10,28,.35);
+}
+.avatar img{display:block;width:100%;height:100%;border-radius:50%}
+.name{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.name svg{flex:none;width:20px;height:20px}
+.tag{font-size:14px;font-weight:600;color:var(--soft)}
+
+/* Hero */
+h1{
+  margin-top:32px;font-size:min(calc((100vw - 44px)*.09),37px);font-weight:800;
+  line-height:1.14;letter-spacing:-.045em;white-space:nowrap;
+}
+h1 span{color:var(--gold)}
+.sub{margin-top:12px;font-size:17px;font-weight:600;letter-spacing:-.01em}
+
+/* Button */
+.shadow{margin-top:22px;animation:hop 1s ease-out infinite}
+@keyframes hop{0%,45%,100%{transform:translateY(0)}18%{transform:translateY(-7px)}60%{transform:translateY(-2px)}72%{transform:translateY(0)}}
+.cta{
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;gap:16px;min-height:112px;padding:14px 20px;border-radius:26px;
+  background:linear-gradient(165deg,#6bf09b 0%,#34dc73 45%,#1fbf59 100%);
+  color:var(--navy);text-decoration:none;
+  box-shadow:
+    inset 0 2px 1px rgba(255,255,255,.75),
+    inset 0 -4px 6px rgba(4,84,38,.35),
+    0 0 0 5px rgba(75,227,132,.22),
+    0 0 30px rgba(75,227,132,.45),
+    0 14px 26px rgba(3,10,28,.4);
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation;
+  transition:transform .15s ease;
+}
+/* soft gloss on the top half */
+.cta::before{
+  content:"";position:absolute;inset:3px 5px 54%;border-radius:22px 22px 60px 60px;
+  background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,.04));
+}
+/* light that sweeps across */
+.cta::after{
+  content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:70px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);
+  transform:translateX(-140px) skewX(-20deg);
+  animation:shine 3s ease-in-out infinite;
+}
+@keyframes shine{0%,45%{transform:translateX(-140px) skewX(-20deg)}85%,100%{transform:translateX(520px) skewX(-20deg)}}
+.cta:active{transform:scale(.975)}
+.icon{
+  position:relative;z-index:1;flex:none;width:68px;height:68px;border-radius:50%;
+  display:grid;place-items:center;background:#fff;box-shadow:0 5px 12px rgba(4,60,28,.32);
+}
+.icon svg{width:36px;height:36px}
+.icon img{width:44px;height:44px;object-fit:contain}
+.icon img+svg{display:none}
+.label{position:relative;z-index:1;display:flex;flex-direction:column}
+.label b{font-size:50px;font-weight:800;letter-spacing:-.05em;line-height:1}
+.label small{margin-top:4px;font-size:16px;font-weight:700;letter-spacing:-.015em;line-height:1.25}
+.note{margin-top:16px;font-size:14px;color:var(--soft);text-align:center;text-wrap:balance}
+
+/* Steps */
+.steps{margin-top:32px;padding:22px 20px;border-radius:20px;background:#fff;color:var(--navy)}
+h2{font-size:20px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+ol{list-style:none;margin-top:16px;display:grid;gap:14px}
+li{display:flex;gap:12px;align-items:flex-start;font-weight:600;line-height:1.45}
+li i{
+  flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  background:var(--navy);color:var(--gold);font-style:normal;font-size:14px;font-weight:800;
+}
+li span{padding-top:2px}
+
+/* Footer */
+footer{margin-top:28px;font-size:13px;color:var(--soft)}
+footer p+p{margin-top:8px}
+details{margin-top:4px}
+summary{padding:10px 0;font-weight:700;color:#fff;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:4px}
+
+@media (min-width:600px){main{padding-top:56px}}
+@media (prefers-reduced-motion:reduce){body::before,.shadow,.cta::after{animation:none}.cta{transition:none}}
+</style>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1925195158926633&amp;ev=PageView&amp;noscript=1"></noscript>
+
+<main>
+  <header class="profile">
+    <div class="avatar"><img src="logo.png" width="56" height="56" alt=""></div>
+    <div>
+      <div class="name">Coupon Nation US
+        <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="#1d9bf0"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="4.2" r="3.2"/><circle cx="17.5" cy="6.5" r="3.2"/><circle cx="19.8" cy="12" r="3.2"/><circle cx="17.5" cy="17.5" r="3.2"/><circle cx="12" cy="19.8" r="3.2"/><circle cx="6.5" cy="17.5" r="3.2"/><circle cx="4.2" cy="12" r="3.2"/><circle cx="6.5" cy="6.5" r="3.2"/></g><path d="M7.6 12.3l3 3 5.8-6.2" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="tag">Deals, coupons, savings</div>
+    </div>
+  </header>
+
+  <h1><span>Deals and coupon codes</span><br>straight to your phone</h1>
+  <p class="sub">We send them on WhatsApp. Free.</p>
+
+  <div class="shadow">
+    <a class="cta" id="cta" href="https://whatsapp.com/channel/0029Vb8y0lw7DAWzi4tihQ3Q">
+      <span class="icon"><img src="whatsapp.png" width="46" height="46" alt="" onerror="this.remove()"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 6h22a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H18l-8 6v-6H9a5 5 0 0 1-5-5V11a5 5 0 0 1 5-5Z" fill="#06122d"/><g stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M25 12.500 15 23.500"/><circle cx="15" cy="13.500" r="2"/><circle cx="25" cy="22.500" r="2"/></g></svg></span>
+      <span class="label"><b>JOIN</b><small>our free deals channel</small></span>
+    </a>
+  </div>
+  <p class="note">Your phone number stays private. Other followers can’t see it, and neither can we.</p>
+
+  <section class="steps">
+    <h2>How to join</h2>
+    <ol>
+      <li><i>1</i><span>Tap the green JOIN button.</span></li>
+      <li><i>2</i><span>WhatsApp opens our channel.</span></li>
+      <li><i>3</i><span>Tap “Follow”, then the bell if you want alerts.</span></li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>We may earn a commission when you buy through our links, at no extra cost to you. Prices and coupons can change or run out at any time.</p>
+    <details>
+      <summary>Privacy</summary>
+      <p>This page uses the Meta Pixel, which tells Meta that you visited and whether you tapped the button. We use it to measure our ads. We don’t ask for your name, email or phone number here.</p>
+    </details>
+    <p>Coupon Nation US is not affiliated with WhatsApp or Meta.</p>
+  </footer>
+</main>
+
+<script>
+// Counts a tap on the button as a "Lead" in Meta Ads
+document.getElementById('cta').addEventListener('click', function () {
+  if (window.fbq) fbq('track', 'Lead');
+});
+</script>
+</body>
+</html>
