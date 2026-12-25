@@ -194,9 +194,9 @@ summary{padding:10px 0;font-weight:700;color:#fff;cursor:pointer}
 </main>
 
 <script>
-// Counts a tap on the button as a "Lead" in Meta Ads
+// Sends a custom "LinkClick" event to the Meta Pixel when the button is tapped
 document.getElementById('cta').addEventListener('click', function () {
-  if (window.fbq) fbq('track', 'Lead');
+  if (window.fbq) fbq('trackCustom', 'LinkClick');
 });
 </script>
 </body>
